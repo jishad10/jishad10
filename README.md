@@ -1,125 +1,80 @@
+
+
 <h1 align="center">Hi 👋, I'm Jahidul Islam Shikdar</h1>
 
-<h3 align="center">
-Software Engineer | Backend Engineering | Cloud & DevOps
-</h3>
+<p align="center">
+  <strong>Software Engineer · Backend Engineering · Cloud &amp; DevOps</strong><br>
+  Dhaka, Bangladesh
+</p>
 
 <p align="center">
-Building scalable backend systems, cloud infrastructure, and reliable production environments.
+  <a href="https://www.linkedin.com/in/jahidul10/">LinkedIn</a> ·
+  <a href="mailto:jishadfuture@gmail.com">Email</a> ·
+  <a href="https://doi.org/10.1109/BECITHCON69222.2025.11504241">IEEE paper</a>
 </p>
 
----
+I'm a Backend & DevOps Engineer at Betopia Group with 2+ years of software engineering experience. I build APIs and multi-tenant applications with Node.js, NestJS, and TypeScript and run them on AWS and Linux.
 
-## 👨‍💻 About Me
+I co-lead a team of 15+ engineers and designers across backend, frontend, AI, and UI/UX. I also automated staging and production releases with Docker and GitHub Actions, cutting manual release steps from 7–8 to 2.
 
-- 💻 Software Engineer with 2+ years of experience specializing in **backend engineering, cloud infrastructure, and production systems**.
-- ⚙️ Currently working across **backend engineering and DevOps**, with hands-on experience in AWS, Linux, Docker, CI/CD, VPS, and production deployments.
-- ☁️ Currently deepening my expertise in **AWS and Kubernetes** as I transition further toward **Cloud & DevOps Engineering**.
-- 🏗️ Interested in **system design, scalable architecture, distributed systems, infrastructure automation, and production reliability**.
-- 🤝 Co-lead of a **15+ member multidisciplinary team** spanning backend, frontend, UI/UX, and AI.
-- 📚 Co-authored a **conference paper published in IEEE BECITHCON 2025**.
+🚀 Selected work
 
----
+Beatboks · Music streaming
 
-## 🛠️ Tech Stack
+I built the backend for catalog management, search, playlists, subscriptions, and personal music libraries.
 
-### Languages
+- Cut bulk upload processing time from 40–45 minutes to 6–7 minutes by running up to five jobs concurrently per BullMQ worker.
+- Counted plays in Redis and updated MongoDB in bulk every five minutes, reducing writes to song records.
+- Deployed the API and workers on EC2 and served an 800 GB music library from private S3 storage through CloudFront.
+- Containerized the API, worker, and Redis with Docker Compose. Configured Elastic Load Balancing and an EC2 Auto Scaling group for future traffic growth.
+
+Noltra AI · Multi-tenant AI platform
+
+I led the backend architecture for six AI agents coordinated by a Chief of Staff agent. Each organization has its own roles and permissions.
+
+- Worked with AI engineers to integrate their FastAPI services, stream responses through server-sent events, and request user approval before sensitive actions.
+- Used idempotency keys in Stripe usage billing so retrying a request wouldn't create duplicate invoice items.
+
+Analytic Soccer · Sports analytics
+
+I co-developed a backend serving 1,500+ users. I built player reports with MongoDB aggregation pipelines and added multipart video uploads to S3 with FFmpeg duration checks.
+
+🛠️ Tech stack
+
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,cs" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,mongodb,postgres,redis,aws,linux,docker,githubactions,nginx,react,nextjs,tailwind&amp;perline=8" alt="TypeScript, JavaScript, Node.js, NestJS, Express, MongoDB, PostgreSQL, Redis, AWS, Linux, Docker, GitHub Actions, Nginx, React, Next.js, and Tailwind CSS">
 </p>
 
-### Backend & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,nextjs,react,dotnet,tailwind" />
-</p>
+Area	Technologies and practices
+Backend	TypeScript, JavaScript, Node.js, NestJS, Express, REST, GraphQL, BullMQ, Socket.IO
+Data	MongoDB, PostgreSQL, MySQL, Redis, Mongoose, Prisma, SQL, indexing, query optimization
+Cloud & DevOps	EC2, S3, CloudFront, Route 53, IAM, VPC, Linux, Docker, GitHub Actions, Nginx, shell scripting
+Frontend	React, Next.js, Tailwind CSS
+Testing & integrations	Jest, OpenAPI, Postman, Stripe, PayPal, Twilio, Recall.ai
+Other languages	Python, C++, C#
 
-**APIs:** REST, GraphQL
+My frontend experience includes turning Figma designs into 12 responsive pages for Pixmart using Next.js, TypeScript, and Tailwind CSS.
 
-### Databases & Data
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma,supabase,firebase" />
-</p>
+🎯 What I'm learning
 
-**Also:** Microsoft SQL Server, Neon, SQL & NoSQL, Database Design, Indexing, Aggregation, Query Optimization, Caching
+I'm building on my backend experience to move toward cloud architecture and platform engineering, with a focus on reliability and security.
 
-### Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,git,github,nginx,terraform,ansible,jenkins" />
-</p>
+- Platform engineering · Kubernetes, infrastructure as code with Terraform, GitOps with Argo CD, and monitoring with Prometheus and Grafana.
+- System design · How distributed services recover from partial failures, handle retries, and scale under load.
+- Cloud security · Least-privilege IAM policies, secrets management, and secure deployment pipelines.
 
-**CI/CD:** GitHub Actions, Jenkins, Argo CD  
-**Monitoring:** Prometheus, Grafana  
-**Infrastructure:** Networking, Shell Scripting
+Certification goals
 
-### System Design
+- Claude Certified Architect: Foundations
+- AWS Certified Solutions Architect – Associate
 
-Distributed Systems · Scalable Architecture · Load Balancing · Auto Scaling · Message Queues · High Availability · Database Scaling · Caching
+📜 Professional certificates
 
-**Messaging:** RabbitMQ · BullMQ
+- IBM DevOps and Software Engineering Professional Certificate
+- Google Project Management Professional Certificate
 
-### Tools & Integrations
+📚 Research
 
-Postman · Swagger · Insomnia · Stripe · Cloudinary · Cloudflare
+I co-authored a study on retinal disease detection using 84,000 OCT scans. Our Inception v3 model achieved 99.7% classification accuracy on the study dataset.
 
----
-
-## 🏗️ What I Work On
-
-- **Backend Engineering** — Scalable APIs, business logic, integrations, payment systems, asynchronous processing, and data-intensive applications.
-- **Cloud & Infrastructure** — AWS, Linux servers, VPS, Docker, networking, Nginx, DNS, SSL/TLS, storage, and production deployments.
-- **DevOps** — CI/CD, GitHub Actions, containerized deployments, automation, server administration, and production operations.
-- **System Design** — Distributed systems, caching, load balancing, asynchronous processing, database scaling, and high-availability architecture.
-
----
-
-## 🚀 Featured Project
-
-### 🎵 Beatboks Music Platform
-
-A scalable music streaming platform built with **NestJS, MongoDB, Redis, BullMQ, AWS, S3, Docker, ELB, and Auto Scaling**.
-
-- Supports **10,000+ users**
-- Asynchronous media processing with **Redis + BullMQ**
-- Large-scale audio and media storage using **AWS S3**
-- Horizontally scalable infrastructure using **ELB + Auto Scaling**
-- Automated deployment using **Docker + GitHub Actions**
-- Redis-based aggregation for high-frequency operations
-
-🔗 **Backend Repository:**  
-https://github.com/jishad10/larsfalck_backend
-
----
-
-## 📚 Publication
-
-**Development and Optimization of a Deep Learning Model Based on Inception v3 for Automated Detection of Retinopathy Using Optical Coherence Tomography Images**
-
-*Conference Paper — IEEE BECITHCON 2025*
-
-**DOI:** 10.1109/BECITHCON69222.2025.11504241
-
-🔗 **IEEE Xplore:**  
-https://ieeexplore.ieee.org/document/11504241
-
----
-
-## 📜 Certifications
-
-- **IBM DevOps and Software Engineering Professional Certificate**  
-  🔗 https://www.coursera.org/account/accomplishments/professional-cert/1QIRR00ZSEUN
-
-- **Google Project Management Professional Certificate**  
-  🔗 https://www.coursera.org/account/accomplishments/specialization/009SUUHL68X8
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/jahidul10/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:jishadfuture@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Gmail"/>
-  </a>
-</p>
+Development and Optimization of a Deep Learning Model Based on Inception v3 for Automated Detection of Retinopathy Using Optical Coherence Tomography Images · IEEE BECITHCON 2025
